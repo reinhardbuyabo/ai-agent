@@ -6,7 +6,7 @@ def main():
     print(root_contents)
     pkg_contents = get_files_info(working_dir, "pkg")
     print(pkg_contents)
-    bin_contents = get_files_info(working_dir, "bin")
+    bin_contents = get_files_info(working_dir, "/bin")
     print(bin_contents)
     up_contents = get_files_info(working_dir, "../")
     print(up_contents)
